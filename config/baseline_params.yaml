@@ -1,0 +1,34 @@
+classical_kt:
+  model: DAS3H-style logistic regression
+  implementation: sklearn.linear_model.LogisticRegression
+  solver: lbfgs
+  max_iter: 1000
+  random_state: [1, 2, 3]
+  features:
+    - learner_id_encoded
+    - item_id_encoded
+    - kc_id_encoded
+    - success_count
+    - failure_count
+    - attempt_count
+    - temporal_counter
+lightweight_ml:
+  model: XGBoost/LightGBM-style feature model
+  fallback_implementation: sklearn.ensemble.GradientBoostingClassifier
+  n_estimators: 200
+  max_depth: 6
+  learning_rate: 0.05
+  subsample: 0.8
+  early_stopping_rounds: 20
+  random_state: [1, 2, 3]
+attention_style:
+  model: AKT/SAINT-style sequence baseline
+  max_seq_len: 100
+  hidden_dim: 64
+  batch_size: 64
+  epochs: 20
+  early_stopping_patience: 3
+  random_state: [1, 2, 3]
+aggregation_controls:
+  full_aggregation: replace_all_multi_kc_items_with_composite_kc
+  random_aggregation: same_aggregation_budget_as_skca_without_decision_criteria

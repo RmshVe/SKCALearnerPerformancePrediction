@@ -1,0 +1,12 @@
+skca:
+  min_support: 2
+  min_cooccurrence: 0.05
+  min_redundancy: 0.70
+  max_validation_auc_drop: 0.002
+  aggregation_score_weights:
+    alpha_frequency: 0.40
+    beta_redundancy: 0.40
+    gamma_sensitivity: 0.20
+  overlap_resolution: sort_by_score_descending_then_recheck
+  candidate_source: item_rows_with_more_than_one_kc
+  accepted_group_label_format: join_original_kc_ids_with_underscore

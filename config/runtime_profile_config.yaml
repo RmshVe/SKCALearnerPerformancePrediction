@@ -1,0 +1,12 @@
+runtime_profile:
+  include_stages:
+    - transform_preprocess_time_s
+    - training_time_s
+    - inference_time_s
+    - peak_memory_mb
+    - total_runtime_s
+  timing_function: time.perf_counter
+  memory_function: tracemalloc_peak_mb
+  exclude:
+    - dataset_download
+    - one_time_file_extraction

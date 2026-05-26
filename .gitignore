@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Local raw datasets - do not commit full benchmark datasets
+data/raw/
+data/processed/
+data/interim/
+
+# Large/generated local outputs
+outputs/tmp/
+outputs/cache/
+
+# Local environment files
+.env
+.env.*
+*.local
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# OS / temporary files
+Thumbs.db
+*.tmp
+*.bak
+
+# Do NOT ignore results/*.csv because manuscript table outputs should be committed

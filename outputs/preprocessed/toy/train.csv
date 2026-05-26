@@ -1,0 +1,9 @@
+learner_id,item_id,kc_list,correct,timestamp
+u1,i1,KC_1|KC_2,1,1
+u1,i2,KC_1|KC_2,0,2
+u2,i1,KC_1|KC_2,0,1
+u2,i2,KC_1|KC_2,1,2
+u3,i1,KC_1|KC_2,1,1
+u3,i2,KC_1|KC_2,1,2
+u4,i1,KC_1|KC_2,0,1
+u4,i2,KC_1|KC_2,0,2

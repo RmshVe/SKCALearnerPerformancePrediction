@@ -1,0 +1,42 @@
+datasets:
+  toy:
+    interactions_path: data/sample/toy_interactions.csv
+    qmatrix_path: data/sample/toy_qmatrix.csv
+    learner_col: learner_id
+    item_col: item_id
+    kc_col: kc_list
+    correct_col: correct
+    time_col: timestamp
+    split: chronological
+  assist17:
+    interactions_path: data/raw/assist17/interactions.csv
+    qmatrix_path: data/raw/assist17/qmatrix.csv
+    learner_col: learner_id
+    item_col: item_id
+    kc_col: kc_list
+    correct_col: correct
+    time_col: timestamp
+    split: chronological
+  algebra05:
+    interactions_path: data/raw/algebra05/interactions.csv
+    qmatrix_path: data/raw/algebra05/qmatrix.csv
+    learner_col: learner_id
+    item_col: item_id
+    kc_col: kc_list
+    correct_col: correct
+    time_col: timestamp
+    split: chronological
+  bridge06:
+    interactions_path: data/raw/bridge06/interactions.csv
+    qmatrix_path: data/raw/bridge06/qmatrix.csv
+    learner_col: learner_id
+    item_col: item_id
+    kc_col: kc_list
+    correct_col: correct
+    time_col: timestamp
+    split: chronological
+split_protocol:
+  train_fraction: 0.70
+  validation_fraction: 0.10
+  test_fraction: 0.20
+  leakage_control: learner_chronological
